@@ -36,3 +36,12 @@ find_term_counts
 find_term_idfs
 find_tf_idfs
 find_vector_space_model
+
+Additionally a small sublibrary of functions for manipulating lists of terms is being developed. At the moment this primarily consists of different ways to prune terms from term lists, all return a subset of the input list which satisfies the stated criteria:
+stopTerms
+percChar
+noDigits
+maxLength
+minLength
+minOccurences
+maxOccurences
